@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdf8ec">
+  <meta name="description" content="Wordweave by ThirteenForty1. Build words together on a shared grid, play with a friend or challenge the bot.">
+  <title>Wordweave · ThirteenForty1</title>
+  <style>
+    :root { color-scheme:light; font-family:ui-rounded,"Segoe UI",sans-serif; color:#25364e; background:#fdf8ec; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100svh; background:linear-gradient(90deg,transparent 27px,#c855633d 27px,#c855633d 29px,transparent 29px),repeating-linear-gradient(#fdf8ec 0 31px,#d7e1e9 31px 32px); }
+    main { width:min(100% - 64px,760px); margin:auto; padding:64px 0 40px; }
+    header { display:flex; align-items:center; gap:14px; margin-bottom:64px; }
+    .mark { display:grid; grid-template-columns:repeat(2,20px); gap:4px; transform:rotate(-9deg); }
+    .mark i { display:block; height:20px; border:2px solid #25364e; border-radius:4px; background:#fffbf2; }
+    .mark i:first-child { background:#eea3a8; }.mark i:last-child { background:#a8caf4; }
+    .studio { margin:0; font-weight:650; font-size:1rem; letter-spacing:.04em; }
+    h1 { margin:0 0 16px; font-size:clamp(2.75rem,9vw,5rem); letter-spacing:-.055em; line-height:1.08; }
+    h1::after { content:""; display:block; width:220px; max-width:90%; height:5px; margin-top:16px; background:linear-gradient(90deg,#a52b37 0 48%,transparent 48% 52%,#19559b 52%); transform:rotate(-1deg); }
+    .intro { max-width:580px; font-size:1.3rem; line-height:1.65; margin:24px 0; }
+    .word { display:flex; gap:8px; margin:32px 0; }
+    .word span { width:70px; height:76px; display:grid; place-items:center; background:#f9dce0; color:#a52b37; border:2px solid #a52b37; border-radius:7px 4px 6px 5px; font-size:2.4rem; font-weight:650; box-shadow:2px 3px 0 #25364e14; }
+    .word span:nth-child(2) { transform:rotate(-2deg); }.word span:last-child { transform:rotate(2deg); }
+    .details { max-width:620px; line-height:1.8; font-size:1rem; }
+    .details p { margin:16px 0; }
+    a { color:#19559b; text-underline-offset:4px; }
+    a:focus-visible { outline:3px solid #a52b37; outline-offset:5px; }
+    footer { margin-top:64px; padding-top:20px; border-top:1px solid #9099a5; font-size:.95rem; line-height:1.7; }
+    footer p { margin:6px 0; }
+    @media(max-width:420px) { main { padding-top:36px; } header { margin-bottom:44px; }.intro { font-size:1.1rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><p class="studio">THIRTEENFORTY1</p></header>
+    <h1>Wordweave</h1>
+    <p class="intro">One shared grid. A new opportunity with every letter.</p>
+    <div class="word" aria-label="Example word: CAT"><span>C</span><span>A</span><span>T</span></div>
+    <div class="details">
+      <p>Take turns placing letters, then swipe across the grid to claim words and score points. Find a new word using existing letters to earn double points.</p>
+      <p>Play together on one device or challenge the bot. Choose a 5 × 5 or 7 × 7 board and learn the moves with an interactive tutorial.</p>
+      <p>A word game for Android, with a notebook-inspired look.</p>
+    </div>
+    <footer>
+      <p>Wordweave by ThirteenForty1</p>
+      <p><a href="https://github.com/sonuartist20-ops">Developer profile on GitHub</a></p>
+    </footer>
+  </main>
+</body>
+</html>
